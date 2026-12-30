@@ -155,7 +155,7 @@ REG_MODELS = {
 }
 CLF_MODELS = {
     "Logistic Regression": LogisticRegression(max_iter=1000, class_weight=CW,
-                                               n_jobs=n_jobs, random_state=42),
+                                                random_state=42),
     "Decision Tree":       DecisionTreeClassifier(max_depth=8, class_weight=CW,
                                                    random_state=42),
     "Random Forest":       RandomForestClassifier(n_estimators=100, class_weight=CW,
